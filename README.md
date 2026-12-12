@@ -25,6 +25,7 @@ The board is also a [PCBWay shared project](https://www.pcbway.com/project/share
 - `pcbway/` holds the assembly BOM, with manufacturer part numbers, and the centroid file for the PCBWay shared project.
 - `docs/bom.md` is the bill of materials, with prices, stock, and part notes.
 - `docs/oscillator-selection.md` compares the 24.576 MHz oscillators considered for Y1 and for portacorder Rev A.
+- `docs/pico2-notes.md` covers wiring, ADC setup and TDM capture with a Raspberry Pi Pico 2.
 - `renders/` holds the front and back board renders and a STEP model of the assembled board.
 - `datasheets/tlv320adc6140.pdf` is the ADC datasheet.
 - `datasheets/ASTX-H11.pdf` is the Y1 oscillator datasheet.
